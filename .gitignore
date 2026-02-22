@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Project specific
+chroma_db/
+audio_files/
+transcripts/
+*.mp3
+*.m4a
+*.ogg
+*.wav
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (IMPORTANT!)
+.env
+secrets.txt
+config_local.py
+*.key
+*.pem
+
+# Logs
+*.log
